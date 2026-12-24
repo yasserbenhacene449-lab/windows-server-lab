@@ -1,6 +1,6 @@
 # 🖥️ Windows Server Administration & Active Directory Journey
 
-Welcome to my daily learning log. This repository is dedicated to documenting my practical journey from zero to mastering Windows Server Administration and Active Directory fundamentals. My goal is to build a solid technical foundation tailored for enterprise environments and upcoming career milestones.
+Hands-on lab log for Windows Server administration. Week 1 covers installing Windows Server 2022 on VMware; Active Directory, DNS, DHCP and Group Policy are the planned next steps, documented here as each lab is completed.
 
 ---
 
@@ -8,7 +8,7 @@ Welcome to my daily learning log. This repository is dedicated to documenting my
 
 * **OS:** Windows Server 2022 (Desktop Experience / Core)
 * **Hypervisor:** VMware Workstation Pro 17
-* **Daily Focus:** 2 Hours of pure hands-on practice, configuration, and troubleshooting.
+* **Practice focus:** hands-on configuration and troubleshooting in a VMware lab
 
 ---
 
@@ -18,10 +18,10 @@ Welcome to my daily learning log. This repository is dedicated to documenting my
 * 📁 [Week 01 Documentation & Labs](./week-01)
 
 ### 🗓️ Week 2: Server Configuration, Static IP & Hostname
-* 📁 Coming soon
+* 📁 Planned
 
 ### 🗓️ Week 3: Active Directory Domain Services (AD DS)
-* 📁 Coming soon
+* 📁 Planned
 
 ### 🗓️ Week 4: DNS & DHCP Services
-* 📁 Coming soon
+* 📁 Planned
