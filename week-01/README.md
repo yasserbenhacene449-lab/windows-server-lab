@@ -45,10 +45,6 @@ This lets VMware apply suitable default hardware settings and drivers.
 | Setting | Value |
 |---|---|
 | VM name | `DC` |
-| vCPUs | _(fill in)_ |
-| RAM | _(fill in)_ |
-| Disk size | _(fill in)_ |
-| Network | _(NAT / Host-only / Bridged)_ |
 
 ---
 
