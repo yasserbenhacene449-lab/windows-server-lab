@@ -1,7 +1,7 @@
 # DC01 — Windows Server 2025 Install, Hostname & Static IP
 
 **Date:** 25 December 2026
-**Status:** Completed and verified. Active Directory Domain Services (AD DS) is **not yet installed or promoted** — that is the next step.
+**Status:** Completed and verified. AD DS was installed and `DC01` promoted to domain controller for `lab.internal` on 26 December 2026 — see [AD DS Installation & Promotion](../adds-promotion-lab-internal).
 
 ## Objective
 
@@ -82,7 +82,7 @@ Took the VirtualBox snapshot **`DC01-clean-static-ip`** — a clean rollback poi
 - Static IPv4 `10.0.2.10/24`, gateway `10.0.2.2`, DNS `10.0.2.10` + `10.0.2.3` ✅
 - `ping 10.0.2.2`: Sent = 4, Received = 4, Lost = 0 (0% loss), average 0 ms ✅
 - Snapshot `DC01-clean-static-ip` taken ✅
-- AD DS installation/promotion: **open** ⏳
+- AD DS installation/promotion: completed 26 December 2026 ✅
 
 ## Troubleshooting — errors diagnosed and fixed
 
@@ -116,4 +116,4 @@ Screenshots were cropped to the VM window and checked before publishing: the hos
 
 ## Next step
 
-Install **Active Directory Domain Services (AD DS)** and promote `DC01` to a domain controller, then verify DNS registration. (Open — not done yet.)
+Done 26 December 2026: [AD DS Installation & Promotion to Domain Controller (`lab.internal`)](../adds-promotion-lab-internal) — including DNS verification, services/shares check and `dcdiag` analysis.
