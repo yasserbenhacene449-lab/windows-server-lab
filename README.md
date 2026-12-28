@@ -1,6 +1,6 @@
 # 🖥️ Windows Server Administration & Active Directory Journey
 
-Hands-on lab log for Windows Server administration. Week 1 covers installing Windows Server 2022 on VMware; the current lab server `DC01` runs Windows Server 2025 in VirtualBox with a static IP and is now the domain controller for the `lab.internal` domain with integrated DNS (Week 2). Users, groups, DHCP and Group Policy are the planned next steps, documented here as each lab is completed.
+Hands-on lab log for Windows Server administration. Week 1 covers installing Windows Server 2022 on VMware; the current lab server `DC01` runs Windows Server 2025 in VirtualBox with a static IP and is now the domain controller for the `lab.internal` domain with integrated DNS (Week 2). Week 3 organizes the company inside the domain: department OUs, users and security groups are done; Group Policy, shared folders and DHCP are the planned next steps, documented here as each lab is completed.
 
 ---
 
@@ -22,7 +22,8 @@ Hands-on lab log for Windows Server administration. Week 1 covers installing Win
 * 📁 [DC01 — AD DS Installation & Promotion to Domain Controller (`lab.internal`)](./week-02/adds-promotion-lab-internal) ✅
 
 ### 🗓️ Week 3: Users, Groups, OUs & Group Policy
-* 📁 Planned
+* 📁 [DC01 — Organizing the Company: OUs, Users & Security Groups (`lab.internal`)](./week-03/ou-users-groups-permissions) ✅
+* 📁 Group Policy & shared folders — planned
 
 ### 🗓️ Week 4: DNS & DHCP Services
 * 📁 Planned
